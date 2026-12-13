@@ -55,6 +55,8 @@ func (c *Client) writePump() {
 }
 
 
+
+
 func persistMessage(msg Message) {
 	if database.DB == nil {
 		return
